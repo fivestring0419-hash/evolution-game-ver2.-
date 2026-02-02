@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>색깔 찾기 게임</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>색깔 찾기 게임</h1>
+            <div class="round-info">
+                <span id="current-round">라운드 1</span>
+                <span id="timer">3</span>
+            </div>
+        </div>
+        
+        <div class="game-area" id="game-area">
+            <!-- 동그라미들이 여기에 생성됩니다 -->
+        </div>
+        
+        <div class="result-screen" id="result-screen" style="display: none;">
+            <h2>라운드 결과</h2>
+            <div class="result-info">
+                <div class="result-item">
+                    <span class="color-label red">빨강:</span>
+                    <span id="red-remaining">0</span>개 남음
+                </div>
+                <div class="result-item">
+                    <span class="color-label blue">파랑:</span>
+                    <span id="blue-remaining">0</span>개 남음
+                </div>
+            </div>
+            <button id="next-round-btn" class="next-btn">다음 라운드</button>
+        </div>
+        
+        <div class="final-screen" id="final-screen" style="display: none;">
+            <h2>게임 완료!</h2>
+            <div class="final-results">
+                <h3>각 라운드별 결과</h3>
+                <div id="final-results-list"></div>
+            </div>
+            <button id="restart-btn" class="restart-btn">다시 시작</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
